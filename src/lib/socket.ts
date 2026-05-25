@@ -15,7 +15,7 @@
 // lib/socket.ts
 import { io } from "socket.io-client";
 
-const socket = io("http://localhost:5000", {
+const socket = io("https://chat-app-backend-1-m5c7.onrender.com", {
   transports: ["websocket"],
   autoConnect: false  // manually connect karenge
 });
